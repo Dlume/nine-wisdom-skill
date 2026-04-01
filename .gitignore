@@ -1,0 +1,15 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.vscode/
+.idea/
+dist/
+build/
+*.pyc
+__pycache__/
+memory/
+evals/
+analysis/
+*.tmp
